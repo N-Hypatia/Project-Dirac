@@ -44,3 +44,14 @@ Contributions are welcome. Please ensure any additions align with the project's 
 ---
 
 *Last updated: January 2026*
+
+<!-- kuro-docs:start -->
+## Project snapshot â€” auto-synced
+
+- **Version** : `0.1.0` (`.release-please-manifest.json`)
+- **Stack** : Projet
+- **Docs** : [docs/README.md](docs/README.md) Â· [CHANGELOG.md](CHANGELOG.md)
+- **DerniÃ¨re release** : aucun tag pour l'instant
+- **Dernier changement** : chore(rules): sync compliance + manifest [kuro sync-rules] (2026-10-04)
+
+<!-- kuro-docs:end -->
